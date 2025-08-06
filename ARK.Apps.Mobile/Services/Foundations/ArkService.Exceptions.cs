@@ -12,7 +12,7 @@ using Xeptions;
 
 namespace ARK.Apps.Mobile.Services.Foundations
 {
-    internal partial class ArkService : IArkService
+    internal partial class ArkService
     {
         private delegate ValueTask<List<Ark>> ReturningArksFunction();
 
